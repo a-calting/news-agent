@@ -1,19 +1,5 @@
 {
   "notified": {
-    "https://www.theguardian.com/environment/2026/dec/02/england-designated-river-swimming-spots-fail-water-quality-tests-environment-agency": "2026-12-02",
-    "https://www.theguardian.com/us-news/2026/dec/02/teen-mauling-grizzly-bear-montana": "2026-12-02",
-    "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss": "2026-12-02",
-    "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking": "2026-12-02",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5": "2026-12-02",
-    "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack": "2026-12-02",
-    "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o?at_medium=RSS&at_campaign=rss": "2026-12-02",
-    "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss": "2026-12-03",
-    "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss": "2026-12-03",
-    "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html": "2026-12-03",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5Dd0ROVUp2d1FtdDR0R1R1TUN5TWlLcDFUS1FsdEZvbFlxRlpZZERPamk2UzVraDNqcWpFanc3LVo0ekxmZ2FpdS03aUd0UDQ4LTQ2UGJaUTB2eTBLc2ZnTWNzSERzR2gxYnE5c3NQdExfdVUtS3RRemVTcnQ2azBZQUpDVWhZczNqdmQ0b2E1WXh2MnVJdGI1NDJrVVFlVzdQS0ZHWklvdDhwTzU1eThQQVNXUVFB?oc=5": "2026-12-03",
-    "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss": "2026-12-03",
-    "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss": "2026-12-03",
-    "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss": "2026-12-03",
     "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss": "2026-12-04",
     "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood": "2026-12-04",
     "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss": "2026-12-04",
@@ -62,20 +48,27 @@
     "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss": "2026-12-08",
     "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html": "2026-12-08",
     "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/": "2026-12-08",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmdKWUNfNmVnV0E5R3N0Q0dhN0pubG84Zmp4c1Y4bWhEVUR2RlNUUEFiV1J6UWpsbFYxNk9Gem9BQlJ1dTJ3YW5fMzUxRzQ0bVQwSjhjeHk1dUFYSW1wZW1JM0J5b2hZNEo3dlNXZk1jZHFOMHk0MDJqUEtjYk1NUWRNaE5LbGhoelpFQ3VxTURHU09UN0RWRUpSaE9YME9Vb1NwTTJnaW5pLU0yRFNVay1WdlNFbThYX1phRjVMaw?oc=5": "2026-12-08"
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmdKWUNfNmVnV0E5R3N0Q0dhN0pubG84Zmp4c1Y4bWhEVUR2RlNUUEFiV1J6UWpsbFYxNk9Gem9BQlJ1dTJ3YW5fMzUxRzQ0bVQwSjhjeHk1dUFYSW1wZW1JM0J5b2hZNEo3dlNXZk1jZHFOMHk0MDJqUEtjYk1NUWRNaE5LbGhoelpFQ3VxTURHU09UN0RWRUpSaE9YME9Vb1NwTTJnaW5pLU0yRFNVay1WdlNFbThYX1phRjVMaw?oc=5": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5": "2026-12-11",
+    "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water": "2026-12-11",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5": "2026-12-11",
+    "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence": "2026-12-11",
+    "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81": "2026-12-11",
+    "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/": "2026-12-11",
+    "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss": "2026-12-11"
   },
-  "last_digest_sent": "2026-12-08",
+  "last_digest_sent": "2026-12-11",
   "category_last_sent": {
-    "animals": "2026-12-08T18:07",
-    "environment": "2026-12-08T18:07",
+    "animals": "2026-12-11T12:48",
+    "environment": "2026-12-11T12:48",
     "military": "2026-12-06T18:24",
-    "politics": "2026-12-06T18:24",
-    "AI": "2026-12-06T18:24",
-    "other": "2026-12-08T18:07",
+    "politics": "2026-12-11T12:48",
+    "AI": "2026-12-11T12:49",
+    "other": "2026-12-11T12:49",
     "stocks": "2026-12-06T18:24",
-    "health": "2026-12-08T18:07",
+    "health": "2026-12-11T12:49",
     "finance": "2026-12-08T18:07",
     "economy": "2026-12-08T18:07",
-    "tech": "2026-12-08T18:07"
+    "tech": "2026-12-11T12:49"
   }
 }
