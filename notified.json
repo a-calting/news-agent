@@ -1,12 +1,5 @@
 {
   "notified": {
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5": "2026-12-11",
-    "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water": "2026-12-11",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5": "2026-12-11",
-    "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence": "2026-12-11",
-    "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81": "2026-12-11",
-    "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/": "2026-12-11",
-    "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss": "2026-12-11",
     "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws": "2026-12-12",
     "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss": "2026-12-12",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5": "2026-12-12",
@@ -55,20 +48,27 @@
     "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk": "2026-12-18",
     "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html": "2026-12-18",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5": "2026-12-18",
-    "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss": "2026-12-18"
+    "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss": "2026-12-18",
+    "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/": "2026-12-19",
+    "https://www.theguardian.com/food/2026/dec/19/fried-chicken-farming-conditions-fastfood": "2026-12-19",
+    "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5": "2026-12-19",
+    "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5": "2026-12-19"
   },
-  "last_digest_sent": "2026-12-18",
+  "last_digest_sent": "2026-12-19",
   "category_last_sent": {
-    "animals": "2026-12-18T19:21",
-    "environment": "2026-12-18T19:21",
-    "military": "2026-12-18T19:21",
-    "politics": "2026-12-18T14:30",
+    "animals": "2026-12-19T08:03",
+    "environment": "2026-12-19T08:03",
+    "military": "2026-12-19T08:03",
+    "politics": "2026-12-19T08:03",
     "AI": "2026-12-18T19:21",
     "other": "2026-12-18T19:21",
-    "stocks": "2026-12-17T22:11",
-    "health": "2026-12-18T14:30",
+    "stocks": "2026-12-19T08:03",
+    "health": "2026-12-19T08:03",
     "finance": "2026-12-18T19:21",
-    "economy": "2026-12-18T14:30",
+    "economy": "2026-12-19T08:03",
     "tech": "2026-12-18T19:21"
   }
 }
