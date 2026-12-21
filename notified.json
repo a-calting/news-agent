@@ -1,12 +1,5 @@
 {
   "notified": {
-    "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss": "2026-12-13",
-    "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks": "2026-12-13",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5": "2026-12-13",
-    "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss": "2026-12-13",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5": "2026-12-13",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5": "2026-12-13",
-    "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss": "2026-12-13",
     "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss": "2026-12-15",
     "https://www.theguardian.com/lifeandstyle/2026/dec/14/the-pet-ill-never-forget-zeus-the-train-loving-cat-who-travelled-37-miles-to-london-alone": "2026-12-15",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5": "2026-12-15",
@@ -77,20 +70,27 @@
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5": "2026-12-20",
     "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast": "2026-12-20",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5": "2026-12-20",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5": "2026-12-20"
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5": "2026-12-20",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbllHM01WNXBlLWhUUzlGbm5ySG9sT2c1WEdfOG5MZTFTQlNHaVdPZFJRUVdwY0VTOVhyM2FrUTItS21pcGZfSC1PUEZ4ZjA0WGY0R1VWMmw5X2ZVVEpHU0JKRl9hdVd2Mmc4cmk2MmlseF9PVlg5SzFHVUE2SXVaV1k2ZGlCTUttS0dFZ1g4cGFEam4wX1dLR0ZTZVRzYU9NajdhRDE0cFZNUm8yY1E?oc=5": "2026-12-21",
+    "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai": "2026-12-21",
+    "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss": "2026-12-21",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5": "2026-12-21",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5": "2026-12-21",
+    "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss": "2026-12-21",
+    "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss": "2026-12-21"
   },
-  "last_digest_sent": "2026-12-20",
+  "last_digest_sent": "2026-12-21",
   "category_last_sent": {
     "animals": "2026-12-20T15:54",
-    "environment": "2026-12-20T15:54",
-    "military": "2026-12-20T20:16",
-    "politics": "2026-12-20T20:16",
-    "AI": "2026-12-19T14:12",
+    "environment": "2026-12-21T08:57",
+    "military": "2026-12-21T08:57",
+    "politics": "2026-12-21T08:57",
+    "AI": "2026-12-21T08:57",
     "other": "2026-12-20T20:16",
     "stocks": "2026-12-19T08:03",
-    "health": "2026-12-20T15:54",
+    "health": "2026-12-21T08:57",
     "finance": "2026-12-20T15:54",
-    "economy": "2026-12-20T20:16",
+    "economy": "2026-12-21T08:57",
     "tech": "2026-12-20T15:54"
   }
 }
